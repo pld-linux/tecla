@@ -1,13 +1,14 @@
 Summary:	Tecla - keyboard layout viewer
 Summary(pl.UTF-8):	Tecla - przeglądarka układów klawiatury
 Name:		tecla
-Version:	50.0
+Version:	51.0
 Release:	1
 License:	GPL v2+
 Group:		Libraries
-Source0:	https://download.gnome.org/sources/tecla/50/%{name}-%{version}.tar.xz
-# Source0-md5:	cc5ae49bae10abcb02040a20e63ef26b
+Source0:	https://download.gnome.org/sources/tecla/51/%{name}-%{version}.tar.xz
+# Source0-md5:	fe1177194f8860e5b1ba410b15303299
 URL:		https://gitlab.gnome.org/GNOME/tecla
+BuildRequires:	gcc >= 5:3.2
 BuildRequires:	gettext-tools
 BuildRequires:	gtk4-devel >= 4.0
 BuildRequires:	libadwaita-devel >= 1.4
@@ -20,7 +21,7 @@ BuildRequires:	tar >= 1:1.22
 BuildRequires:	wayland-devel
 BuildRequires:	xorg-lib-libxkbcommon-devel
 BuildRequires:	xz
-Requires:	libadwaita >= 1.4
+Requires:	libadwaita%{?_isa} >= 1.4
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
